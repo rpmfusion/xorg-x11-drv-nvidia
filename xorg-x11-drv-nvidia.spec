@@ -21,7 +21,7 @@
 
 Name:            xorg-x11-drv-nvidia
 Epoch:           3
-Version:         620.73.04
+Version:         620.85.02
 Release:         1%{?dist}
 Summary:         NVIDIA's proprietary display driver for NVIDIA graphic cards
 
@@ -690,6 +690,9 @@ fi ||:
 %endif
 
 %changelog
+* Tue Dec 01 2026 Leigh Scott <leigh123linux@gmail.com> - 3:620.85.02-1
+- Update to 620.85.02 release
+
 * Wed Nov 18 2026 Leigh Scott <leigh123linux@gmail.com> - 3:620.73.04-1
 - Update to 620.73.04 release
 
